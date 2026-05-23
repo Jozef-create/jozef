@@ -1,0 +1,33 @@
+✓,V.,Poznámky,Text,Typ,Ponuka,Riadok v Príznní DPH
+☑,1,X,Skratka,Text,---,---
+☑,2,PB,Tuzemské plnenia - bez nárok,P03 Tuzemské plnenia (§ 49 odz. 2),ř,---
+☑,2,PBnadEU,Nadobudnutie tovaru z iného štátu EU - bez nárok,P06 Nadobudnutie tovaru z iného s,---,---
+☑,3,PBsluz,Poskytnutie služieb a tovarov pri ktorých dan plat prijemca - bez nárok,P09 Poskytnutie služieb a tovarov,---,---
+☑,4,PBtovar,Dovoz tovaru - bez nárok,P12 Dovoz tovaru (§ 49 odz. 2 pism),---,---
+☑,5,PD,Tuzemské plnenia,P01 Tuzemské plnenia (§ 49 odz. 2),ř,"18, 18a, 19, 20, 20a, 21"
+☑,6,PDlodb,Nadobudnutie tovaru piyun odberateľom,P13 Nadobudnutie tovaru piyun,---,---
+☑,7,PDdopr,Nadobudnutie nového dopravného prostriedku,P14 Nadobudnutie nového doprav,---,"18, 18a, 19"
+☑,8,PDnadEU,Nadobudnutie tovaru z iného štátu EU,P04 Nadobudnutie tovaru z iného s,ř,"18, 18a, 19"
+☑,9,PDopf53b,Oprava odpočítanej dane (§53),P27 Oprava odpočítanej dane (§ 53),---,29
+☑,10,PDoprava,Oprava odpočítanej dane - osobitná úprava §6ď,P15 Oprava odpočítanej dane,ř,28
+☑,11,PDoper-Os,Oprava odpočítanej dane - osobitná úprava §6ď,P21 Oprava odpočítanej dane (§53),---,28
+☑,12,PDoper-Os,Oprava odpočítanej dane - faktúra vystavená v osobitnej úprave §6ď,P25 Oprava odpočítanej dane (§53),---,28
+☑,13,PD-OsU,Tuzemské plnenia - osobitná úprava §6ď,P19 Tuzemské plnenia (§ 49 odz. 2 p),---,"18, 18a, 19, 20, 20a, 21"
+☑,14,PD-OsUdo,Tuzemské plnenia - faktúra vystavená v osobitnej úprave §6ď,P23 Tuzemské plnenia (§ 49 odz. 2 p),---,"18, 18a, 19, 20, 20a, 21"
+☑,15,PDsluz,Poskytnutie služieb a tovarov pri ktorých dan plat prijemca,P07 Poskytnutie služieb a tovarov,ř,"18, 18a, 19"
+☑,16,PDtovar84a,Dovoz tovaru (dan uhradiený podľa § 84 ods. 3),P29 Dovoz tovaru (dan uhradiený podľa,---,"18, 18a, 19, 23a, 23b, 23c"
+☑,17,PDtovar,Dovoz tovaru,P10 Dovoz tovaru (§ 9 odz. 2 pism),---,"18, 19, 20, 22, 22a, 23"
+☑,18,PK,Tuzemské plnenia - krátit nárok,P02 Tuzemské plnenia (§ 49 odz. 2),ř,"18, 18a, 19, 20, 20a, 21"
+☑,19,PKnadEU,Nadobudnutie tovaru z iného štátu EU - krátit nárok,P05 Nadobudnutie tovaru z iného s,---,"18, 18a, 19"
+☑,20,PKoprS3b,Oprava odpočítanej dane (§53) - krátit nárok,P28 Oprava odpočítanej dane (§53),---,29
+☑,21,PKoprava,Oprava odpočítanej dane (§ 53) - krátit nárok,P18 Oprava odpočítanej dane (§53,ř,28
+☑,22,PKopr-OsU,Oprava odpočítanej dane - osobitná úprava §6ď - krátit nárok,P22 Oprava odpočítanej dane (§53,---,28
+☑,23,PKopr-OsU,Oprava odpočítanej dane - faktúra vystavená v osobitnej úprave §6ď - krátit nárok,P26 Oprava odpočítanej dane (§53),---,28
+☑,24,PK-OsU,Tuzemské plnenia - osobitná úprava §6ď - krátit nárok,P20 Tuzemské plnenia (§ 49 odz. 2 p,---,"18, 18a, 19, 20, 20a, 21"
+☑,25,PK-OsUdo,Tuzemské plnenia - faktúra vystavená v osobitnej úprave §6ď - krátit nárok,P24 Tuzemské plnenia (§ 49 odz. 2 p,ř,"18, 18a, 19, 20, 20a, 21"
+☑,26,PKsluz,Poskytnutie služieb a tovarov pri ktorých dan plat prijemca - krátit nárok,P08 Poskytnutie služieb a tovarov,---,"18, 18a, 19"
+☑,27,PKtovar84a,Dovoz tovaru (dan uhradiený podľa § 84 ods. 3) - krátit nárok,P30 Dovoz tovaru (dan uhradiený s,---,"18, 18a, 19, 23a, 23b, 23c"
+☑,28,PKtovar,Dovoz tovaru - krátit nárok,P11 Dovoz tovaru (§ 49 odz. 2 pism),---,"18, 18a, 19, 22, 22a, 23"
+☑,29,PN,Nezahrnúť do priznaní DPH,P - Nezahrňoova do priznaní DPH,ř,---
+☑,30,PNiezyme,Nezahrnúť do priznaní DPH - nezemeradovať DPH,P - Nezahrňoova do priznaní DPH,---,---
+☑,31,PVdan,Vrátená dan,P16 Vrátená daň,---,31
